@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User-Defined Function</title>
+    <link rel="stylesheet" href="unserfun.css">
+    <script src="userfun.js"></script>
+</head>
+<body>
+    
+    <div class="parent">
+        <legend id="leg">User-Defined Function</legend>
+        <!--task1
+        Even or Odd Function: Write a JavaScript program that defines a function 
+checkEvenOdd(num) which accepts a number and uses if...else to return whether
+the number is even or odd.-->
+        <div class="task1">
+            <input type="number" id="numInput" placeholder="Enter a number">
+            <button onclick="checkEvenOdd()">Check Even/Odd</button>
+            <h3 id="result">Result will be displayed here</h3>
+        </div>
+<!--task2
+Largest Number Function: Write a JavaScript program that defines a function 
+findLargest(a, b, c) which accepts three numbers and uses conditional statements
+to find and return the largest number.-->
+<div class="task2">
+    <input type="number" id="aInput" placeholder="Enter first number">
+    <input type="number" id="bInput" placeholder="Enter second number">
+    <input type="number" id="cInput" placeholder="Enter third number">
+    <button onclick="findLargest()">Find Largest</button>
+    <div id="t2">Result of the Comparision</div>
+</div>
+<!--task3 
+Factorial Function: Write a JavaScript program that defines a function factorial(n)
+which accepts a positive integer and uses a loop to calculate and return its factorial-->
+<div class="task3">
+    <input type="number" id="factnum" placeholder="Enter a number to finde its factorial">
+    <button onclick="findfact()">Find factorial</button>
+    <div id="t3">Result</div>
+    
+</div>
+<!--task4
+Simple Calculator Function: Write a JavaScript program that defines a function
+calculate(a, b, operator) which accepts *two numbers and an operator (+, -, , /) and uses conditional branching to perform and return the appropriate calculation.-->
+<div class="task4">
+<input type="number" id="ina" placeholder="Enter a number" >
+<input type="number" id="inb" placeholder="Enter a number">
+<input type="text" id="ope" placeholder="Enter operator">
+<button onclick="operation()">Result of the operator</button>
+<div id="t4">Result Display</div></div>
+<!--task5
+Grade Function: Write a JavaScript program that defines a function 
+findGrade(mark) which accepts a student's mark and uses if...else if...else 
+to return the grade A, B, C, D, or F based on the mark.
+-->
+<div class="task5">
+<input type="number" id="ingrade" placeholder="Enter your marks">
+<button onclick="findGrade()">Your grade</button>
+<div id="t5">Result Display</div>
+</div>
+
+    </div>
+</body>
+</html>

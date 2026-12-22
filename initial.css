@@ -1,0 +1,85 @@
+.task1{
+    border: 2px solid red;
+    width: 300px;
+    height: 250px;
+    padding: 20px;
+    margin: 15px;
+}
+.task2{
+    border: 2px solid blue;
+    width: 300px;
+    height: 250px;
+    padding: 20px;
+    margin: 15px;
+}
+
+.task3{
+    border: 2px solid green;
+    width: 300px;
+    height: 250px;
+    padding: 20px;
+    margin: 15px;
+}
+
+.task4{
+    border: 2px solid yellow;
+    width: 300px;
+    height: 250px;
+    padding: 20px;
+    margin: 15px;
+}
+
+.task5{
+    border: 2px solid purple;
+    width: 300px;
+    height: 250px;
+    padding: 20px;
+    margin: 15px;
+}
+
+.task6{
+    border: 2px solid orange;
+    width: 300px;
+    height: 250px;
+    padding: 20px;
+    margin: 15px;
+}
+
+.task7{
+    border: 2px solid pink;
+    width: 300px;
+    height: 250px;
+    padding: 20px;
+    margin: 15px;
+}
+.parent{
+    border: 2px solid black;
+    display: flex;
+    flex-wrap: wrap;
+    width: 80%;
+    margin:20px;
+}
+
+.task8{
+    border: 2px solid brown;
+    width: 300px;
+    height: 250px;
+    padding: 20px;
+    margin: 15px;
+}
+
+.task9{
+    border: 2px solid gray;
+    width: 300px;
+    height: 250px;
+    padding: 20px;
+    margin: 15px;
+}
+
+.task10{
+    border: 2px solid cyan;
+    width: 300px;
+    height: 250px;
+    padding: 20px;
+    margin: 15px;
+}

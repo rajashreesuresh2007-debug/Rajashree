@@ -1,202 +1,134 @@
-var t= Number(prompt("Enter Tamil mark: "))
-var e=  Number(prompt("Enter English mark: "))
-var m= Number(prompt("Enter Maths mark: "))
-/*var s= Number(prompt("Enter Science mark: "))*/
-let tm= Number(prompt("Enter your theory mark: "))
-let pm=Number(prompt("Enter your practical mark: "))
-if( 0<=tm && tm<=70){
-    console.log(tm);
-    if( 0<=pm && pm<=30){
-     console.log(pm);
-} 
+// demo
+function disp(){
+    document.getElementById("hello").textContent="Rajashree";
 }
-var sm= tm+pm
-var ss= Number(prompt("Enter Social Science: "))
-console.log("Your Tamil mark: ",t)
-console.log("Your English mark: ",e)
-console.log("Your science mark: ",sm)
-console.log("Your Maths mark: ",m)
-console.log("Your Social Science mark: ",ss)
 
-function total(){
-    let tot=t+e+m+sm+ss
-    console.log("Your Total marks: ",tot);
-}
-total()
-function avg(){
-    let avg=((t+e+m+sm+ss)/5)
+// task1
+// let num= Number(prompt("Enter a number:"))
 
-    console.log("Average of your marks: ",avg);
-}
-avg()
-function per(){
-    var percentage=(((t+e+m+sm+ss)/500)*100)
-    console.log("percentage of your marks: ",percentage);
-    if(percentage>80){
-   console.log("Grade 1");
-}
-else if(percentage>=60 && per<=80){
-    console.log("Grade 2");
-}
-else if(percentage<60){
-     console.log("Grade 3");
-}
-}
-    per()
-
-
-
-
-/*var c= Number(prompt("Enter Centigrate: "))
-function fartocen(){
-    let c = ((5/9)*(f-32))
-    let f= ((9/5)*(c+32))
-    console.log("Centigrate in Farenheit: ",f);
-}
-fartocen()*/
-
-/*let a=12
-let b=4
-console.log("a= ",b);
-console.log("b= ",a);*/
-
-/*let n= Number(prompt("Enter a number: "))
-if(n>=0 && n<=9){
-    console.log("Single digit number");
-    if(n==1){
-        console.log("One");
-        }
-        else if(n==2){
-            console.log("Two");
-        }
-        else if(n==3){
-            console.log("Three");
-        }
-        else if(n==4){
-            console.log("Four");
-        }
-        else if(n==5){
-            console.log("Five");
-        }
-        else if(n==6){
-            console.log("Six");
-        }
-        else if(n==7){
-            console.log("Seven");
-        }
-        else if(n==8){
-            console.log("Eight");
-        }
-        else if(n==9){
-            console.log("Nine");
-        }
-        else if(n==0){
-            console.log("Zero");
-        }
-    }
-else{
-    console.log("Double digit number");
-    
-}*/
-/* Greatest number among three numbers
-let a=Number(prompt("Enter a: "))
-let b=Number(prompt("Enter b: "))
-let c=Number(prompt("Enter c: "))
-if(a==b==c){
-    console.log("Equal");
-    
-}
-else if(a==b<c){
-    console.log(" a and b are equal but c is greater");
-}
-else if(a==c<b){
-    console.log("a and c are equal but b is greater");
-}
-else if(b==c<a){
-    console.log("b and c equal but a is greater");
-}
-else if(a<b<c){
-    console.log(" a is less than b, b is less than c, c is greater");
-}
-else if(b<a<c){
-    console.log(" b is less than a, a is less than c, c is greater");
-}
-else if(b<c<a){
-    console.log("b is less than c, c is less than a,a is greater");
-}
-else if(c<b<a){
-    console.log(" c is less than b, b is less than a, a is greater");
-}
-else if(a<c<b){
-    console.log("a is less than c, c is less than b,b is greater");
-}
-else if(c<a<b){
-    console.log("c is less than a, a is less than b, b is greater");
-}*/
-
-/*Calculator
-let expression= prompt("Enter operation(+ , -, *, /)")
-let a= Number(prompt("Enter a: "))
-let b=Number(prompt("Enter b: "))
-if(expression=='+')
-{
-    console.log(a+b);
-}
-else if(expression=='-')
-{
-    if(a>b){
-    console.log(a-b);}
-    else{
-        console.log(b-a);
-    }
-}
-else if(expression=='*')
-{
-    console.log(a*b);
-}
-else if(expression=='/')
-{
-    if(a>b){
-    console.log(a/b);}
-    else{
-        console.log(b/a);
-    }
-}*/
-
-/*let unit= Number(prompt("Enter the units consumed: "))
-if(unit >200 && unit <= 300){
-    console.log("3.50 energy bill rate for 200-300 units used")
-}
-else if(unit >100 && unit <=200){
-    console.log("2.50 energy bill rate For 100-200 units")
-}
-else if(unit<100){
-    console.log("1.50 energy bill rate for below 100 units used")
-}*/
-
-// Two digit Number
-/*let n=Number(prompt("Enter a two digit number: "))
-if(n>=10 && n<100){
-    console.log("The given number is a two digit number");
+function dip(){
+  let num= Number(document.getElementById("ip").value);
+if(num>0){
+    document.getElementById("t1").innerHTML="Positive number";
+    console.log("Positive number")
 }
 else{
-    console.log("Provide two digit number")
+    document.getElementById("t1").innerHTML="Negative number";
 }
-let a= ("First digit number",n/10)
-let b= ("Second digit number",n%10)
-console.log(a);
-console.log(b);*/
-
-// practical and theory mark total
-/*let tm= Number(prompt("Enter your theory mark: "))
-let pm=Number(prompt("Enter your practical mark: "))
-if( 0<=tm && tm<=50){
-    console.log("Your theory mark is: ",tm);
-    if( 0<=pm && pm<=50){
-     console.log("Your practical mark is: ",pm);
-} 
 }
-let total= tm+pm
-console.log("Your total marks: ",total)*/
 
+// task2
+// voting eligibility
+function checkVotingEligibility(){
+    let age=Number(document.getElementById("ageInput").value);
+    if(age >= 18){
+        document.getElementById("votingResult").innerHTML="<h3>Eligible to Vote</h3>";
+    } else {
+        document.getElementById("votingResult").innerHTML="<h3>Not Eligible to Vote</h3>";
+    }
+}
 
+//task3
+function checkEvenOdd(){
+    let num= Number(document.getElementById("evenOddInput").value);
+    if(num % 2 == 0){
+        document.getElementById("evenOddResult").innerHTML="<h3>Even Number</h3>";
+    } else {
+        document.getElementById("evenOddResult").innerHTML="<h3>Odd Number</h3>";
+    }
+}
+
+//task4
+function classifyNumber(){
+    let num= Number(document.getElementById("numberInput").value);
+    if(num > 0){
+        document.getElementById("classificationResult").innerHTML="<h3>Positive Number</h3>";
+    } else if(num < 0){
+        document.getElementById("classificationResult").innerHTML="<h3>Negative Number</h3>";
+    } else {
+        document.getElementById("classificationResult").innerHTML="<h3>Zero</h3>";
+    }
+}
+
+//task5
+function determineGrade(){
+    let marks= Number(document.getElementById("marksInput").value);
+    if(marks >= 80){
+        document.getElementById("gradeResult").innerHTML="<h3>A</h3>";
+    } else if(marks >= 60){
+        document.getElementById("gradeResult").innerHTML="<h3>B</h3>";
+    } else if(marks >= 40){
+        document.getElementById("gradeResult").innerHTML="<h3>C</h3>";
+    } else {
+        document.getElementById("gradeResult").innerHTML="<h3>F</h3>";
+    }
+}
+
+//task6
+function findLargest(){
+    let num1= Number(document.getElementById("num1Input").value);
+    let num2= Number(document.getElementById("num2Input").value);
+    if(num1 > num2){
+        document.getElementById("largestResult").innerHTML="<h3>First number is largest</h3>";
+    } else if(num2 > num1){
+        document.getElementById("largestResult").innerHTML="<h3>Second number is largest</h3>";
+    } else {
+        document.getElementById("largestResult").innerHTML="<h3>Both numbers are equal</h3>";
+    }
+}
+
+//task7
+function validateLogin(){
+    let name= document.getElementById("usernameInput").value;
+    let password= document.getElementById("passwordInput").value;
+    if (name == "admin"){
+        document.getElementById("loginResult").innerHTML="<h3>Login Successful</h3>";
+            if(password == "admin123"){
+                document.getElementById("loginResult").innerHTML="<h3>Login Successful</h3>";
+            }
+    } else {
+        document.getElementById("loginResult").innerHTML="<h3>Login Failed</h3>";
+    }
+}
+
+//task8
+function checkRange(){
+   let range= Number(document.getElementById("rangeInput").value);
+    if(range>0){
+      document.getElementById("rangeResult").innerHTML="<h3>Positive Number</h3>";
+      if(range<=50){
+        document.getElementById("rangeResult").innerHTML="<h3>Number is below or equal to 50</h3>";
+      }
+    }
+    else{
+        document.getElementById("rangeResult").innerHTML="<h3>Above 50</h3>";
+    }
+}
+
+//task9
+function classifyConsumption(){
+    let consumption= Number(document.getElementById("unitsInput").value);
+    if(consumption <= 100){
+        document.getElementById("consumptionResult").innerHTML="<h3>Low</h3>";
+    } else if(consumption <= 200){
+        document.getElementById("consumptionResult").innerHTML="<h3>Medium</h3>";
+    } else if(consumption <= 300){
+        document.getElementById("consumptionResult").innerHTML="<h3>High</h3>";
+    } else {
+        document.getElementById("consumptionResult").innerHTML="<h3>Very High</h3>";
+    }
+}
+
+//task10
+function checkAdmissionEligibility(){
+    let marks= Number(document.getElementById("admissionMarksInput").value);
+    let age= Number(document.getElementById("admissionAgeInput").value);
+    if(marks >= 50){
+        document.getElementById("admissionResult");
+        if(age >= 18){
+            document.getElementById("admissionResult").innerHTML="<h3>Eligible for Admission</h3>";
+        }
+    } else {
+        document.getElementById("admissionResult").innerHTML="<h3>Not Eligible for Admission</h3>";
+    }
+}

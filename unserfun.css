@@ -1,0 +1,54 @@
+#leg{
+  font-size: large;
+  border: 2px solid;
+  height: 20px;
+  width: 100%;
+  text-align: center;
+  text-decoration: underline red;
+  color: solid green; 
+}
+.parent{
+    border: 2px solid;
+    display: flex;
+    width: 700px;
+    height:700px;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    border-radius: 10px;
+    margin-left: 350px;
+}
+.task1{
+    border: 2px solid blue;
+    height: 150px;
+    width: 200px;
+    padding: 10px;
+    margin: 20px;
+}
+.task2{
+    border: 2px solid violet;
+    height: 150px;
+    width: 200px;
+     padding: 10px;
+     margin: 20px;
+}
+.task3{
+    border: 2px solid purple;
+    height: 150px;
+    width: 200px;
+     padding: 10px;
+     margin: 20px;
+}
+.task4{
+    border: 2px solid yellowgreen;
+    height: 150px;
+    width: 200px;
+     padding: 10px;
+     margin: 20px;
+}
+.task5{
+    border: 2px solid peru;
+    height: 150px;
+    width: 200px;
+     padding: 10px;
+     margin: 20px;
+}

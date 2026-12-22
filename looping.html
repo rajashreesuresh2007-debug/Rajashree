@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Looping Examples</title>
+    <script src="./looping.js"></script>
+    <link rel="stylesheet" href="./looping.css">
+</head>
+<body>
+    <div class="parent">
+        <legend> Looping Examples</legend>
+        <!--task1
+         Print Numbers: Write a JavaScript program that uses a for loop
+to print numbers from 1 to 20.-->
+        <div class="task1">
+            <button onclick="printNumbers()">Print Numbers</button>
+        </div>
+
+         <!--task2
+         Even Numbers: Write a JavaScript program that accepts a number n and
+uses a for loop to print all even numbers from 1 to n.--> 
+        <div class="task2">
+            <input type="number" id="n" placeholder="Enter a number">
+            <button onclick="printEvenNumbers()">Print Even Numbers</button>
+        </div>
+         <!--task3
+          Multiplication Table: Write a JavaScript program that accepts a number and 
+uses a for loop to display its multiplication table from 1 to 10.--> 
+        <div class="task3">
+            <input type="number" id="tablenum" placeholder="Enter a number">
+            <button onclick="printMultiplicationTable()">Print Multiplication Table</button>
+        </div>
+        <!--task4
+        Sum of Numbers: Write a JavaScript program that accepts a number n
+and uses a for loop to calculate and display the sum of numbers from 1 to n.--> 
+        <div class="task4">
+            <input type="number" id="sumnum" placeholder="Enter a number">
+            <button onclick="printSum()">Print Sum</button>
+        </div>
+         <!--task5
+         Reverse Counting: Write a JavaScript program that accepts a number n
+and uses a for loop to print numbers from n down to 1.--> 
+        <div class="task5">
+            <input type="number" id="revnum" placeholder="Enter a number">
+            <button onclick="printReverseCounting()">Print Reverse Counting</button>
+        </div>
+         <!--task6
+         Count Digits: Write a JavaScript program that accepts a positive integer and
+uses a while loop to count and display the number of digits in the given number.-->
+        <div class="task6">
+            <input type="number" id="digitnum" placeholder="Enter a positive integer">
+            <button onclick="countDigits()">Count Digits</button>
+            <div id="result">Result</div>
+        </div>
+         <!--task7
+         Sum of Digits: Write a JavaScript program that accepts a positive integer and
+uses a while loop to calculate and display the sum of its digits.-->
+         <div class="task7">
+            <input type="number" id="sumdigitnum" placeholder="Enter a positive integer">
+            <button onclick="sumOfDigits()">Sum of Digits</button>
+            <div id="res">Result</div>
+         </div>
+         <!--task8
+         Number Guessing: Write a JavaScript program that stores a secret number and 
+uses a while loop to repeatedly accept guesses until the user enters the correct number, displaying "Correct" when successful.-->
+         <div class="task8">
+            <input type="number" id="guessnum" placeholder="Enter your guess">
+            <button onclick="guessNumber()">Guess Number</button>
+            <div id="prt">Result</div>
+         </div>
+
+         <!--task9
+          User Input Until Zero: Write a JavaScript program that repeatedly accepts numbers
+using a do...while loop, calculates their sum, and stops when the user enters 0, then displays the final sum.-->
+         <div class="task9">
+            <input type="number" id="usernum" placeholder="Enter a number">
+            <button onclick="userInputUntilZero()">Calculate Sum</button>
+            <div id="t9">Result</div>
+         </div>
+
+         <!--task10
+         Menu-Driven Program: Write a JavaScript program using a do...while loop to 
+repeatedly display a menu with options 1. Add, 2. Subtract, 3. Exit, perform the
+selected operation, and continue until the user chooses Exit.--> 
+         <div class="task10">
+            <input type="number" id="add" placeholder="Enter a number">
+            <h4 id="men4">MENU:</h4>
+            <ol id="list">
+                <li>Add</li>
+                <li>Subtract</li>
+                <li>Exit</li>
+            </ol>
+            <button onclick="menuDrivenProgram()">Start Menu-Driven Program</button>
+            <div id="t10">Result</div>
+         </div>
+          </div>
+          
+         
+
+</body>
+</html>

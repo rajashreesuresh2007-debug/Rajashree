@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=., initial-scale=1.0">
+    <title>Document</title>
+    <script src="./prefun.js"></script>
+    <link rel="stylesheet" href="./prefun.css">
+</head>
+<body>
+    <div class="parent">
+        <legend id="leg">The Pre-defined function</legend>
+        <!-- task-1
+          String Conversion: Write a JavaScript program that accepts a string and 
+uses the predefined functions toUpperCase() and toLowerCase() to display 
+the string in uppercase an<input type="text" id="t1" placeholder="Enter a string">
+    <button></button>-->
+    <div class="task1">
+        <input type="text" id="string" placeholder="Enter a string">
+        <button onclick="caseSwap()">Case Swap</button>
+        <div id="t1">Upper</div>
+        <div id="t12">Lower</div>
+    </div>
+
+         <!-- task-2
+          String Search: Write a JavaScript program that accepts a sentence and 
+a word and uses the predefined includes() function to check whether the 
+word is present in the sentence.-->
+        <div class="task2">
+          <input type="text" name="txt2" id="str1" placeholder="Enter a sentence: ">
+          <input type="text" name="txt21" id="n1" placeholder="Enter a word to check: ">
+          <button onclick="check()">Word Check</button>
+          <div id="t2">Result</div>
+        </div>
+         <!-- task-3
+          Number Calculation: Write a JavaScript program that accepts a decimal number
+and uses the predefined Math.round(), Math.floor(), and Math.ceil() functions
+to display the rounded, floor, and ceiling values.-->
+        <div class="task3">
+            <input type="number" id="num3" placeholder="Enter a value">
+            <button onclick="num()">Number values</button>
+            <div id="t3">Result display</div>
+        </div>
+         <!-- task-4
+          Random Number Generator: Write a JavaScript program that uses the predefined 
+Math.random() and Math.floor() functions to generate and display a random number
+between 1 and 10.-->
+        <div class="task4">
+            <button onclick="gen()">Number generation</button>
+            <div id="t4">Result display</div>
+        </div>
+         <!-- task-5
+          Array Processing: Write a JavaScript program that stores five numbers 
+in an array and uses predefined methods such as push(), pop(), and sort() to add a number, 
+remove the last number, and sort the array.-->
+        <div class="task5">
+            <input type="number" id="array" placeholder="Enter the array values">
+            <input type="number" id="array1" placeholder="Enter the array values">
+            <input type="number" id="array2" placeholder="Enter the array values">
+            <input type="number" id="array3" placeholder="Enter the array values">
+            <input type="number" id="array4" placeholder="Enter the array values">
+            <button onclick="array()">Array Sequence</button>
+            <div id="a1">The array sequence</div>
+
+        </div>
+    </div>
+</body>
+</html>

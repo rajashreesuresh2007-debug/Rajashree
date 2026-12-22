@@ -3,10 +3,138 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Web Page</title>
     <script src="./initial.js"></script>
+    <link rel="stylesheet" href="./initial.css">
 </head>
 <body>
+    <h1 id="hello">Welcome to My Web Page</h1>
+    <button id="myButton" onclick="disp()">Click Me</button>
+
+    <!-- task1
+     Positive Number Check: Write a JavaScript program that accepts a number and uses a simple 
+if statement to display "Positive Number" only when the entered number is greater than 0.
+      -->
+
+      <div class="parent">
+        
+      <div class="task1">
+        <h3>Positive Number Check</h3>
+      <input type="number" id="ip" placeholder="Enter a number">
+      <button onclick="dip()">Check</button>
+      <h1 id="t1">Result</h1>
+     </div>
+
+
+     <!--task2
+     Voting Eligibility: Write a JavaScript program that accepts a person's age and
+uses if...else to display "Eligible to Vote" when the age is 18 or above,
+otherwise display "Not Eligible to Vote".
+     -->
+
+     <div class="task2">
+        <h3>Voting Eligibility</h3>
+        <input type="number" id="ageInput" placeholder="Enter your age">
+        <button onclick="checkVotingEligibility()">Check Eligibility</button>
+        <h1 id="votingResult">Result</h1>
+     </div>
+ 
+     <!--task3Even or Odd: Write a JavaScript program that accepts an integer and uses if...else
+to check whether the number is even or odd and display the appropriate result.-->
     
+     <div class="task3">
+        <h3>Even or Odd Check</h3>
+        <input type="number" id="evenOddInput" placeholder="Enter an integer">
+        <button onclick="checkEvenOdd()">Check Even/Odd</button>
+        <h1 id="evenOddResult">Result</h1>
+     </div>
+    
+    <!--task4
+    Number Classification: Write a JavaScript program that accepts a number and uses
+else if to determine whether it is positive, negative, or zero.-->
+
+    <div class="task4">
+        <h3>Number Classification</h3>
+        <input type="number" id="numberInput" placeholder="Enter a number">
+        <button onclick="classifyNumber()">Classify</button>
+        <h1 id="classificationResult">Result</h1>
+     </div>
+
+     <!-- task5
+     Student Grade: Write a JavaScript program that accepts a student's mark and uses
+an else if ladder to display A, B, C, D, or F according to suitable mark ranges.-->
+
+    <div class="task5">
+        <h3>Student Grade</h3>
+        <input type="number" id="marksInput" placeholder="Enter marks">
+        <button onclick="determineGrade()">Determine Grade</button>
+        <h1 id="gradeResult">Result</h1>
+    </div>
+
+    <!-- task6
+    Largest of Two Numbers: Write a JavaScript program that accepts two numbers and 
+uses if...else to compare them and display the larger number or "Both are Equal"
+when they are the same.-->
+
+    <div class="task6">
+        <h3>Largest of Two Numbers</h3>
+        <input type="number" id="num1Input" placeholder="Enter first number">
+        <input type="number" id="num2Input" placeholder="Enter second number">
+        <button onclick="findLargest()">Find Largest</button>
+        <h1 id="largestResult">Result</h1>
+    </div>
+
+<!-- task7
+ Login Validation: Write a JavaScript program that accepts a username and password
+and uses nested if statements to first check whether the username is correct and then
+check whether the password is correct, displaying an appropriate login message. -->
+
+    <div class="task7">
+        <h3>Login Validation</h3>
+        <input type="text" id="usernameInput" placeholder="Enter username">
+        <input type="password" id="passwordInput" placeholder="Enter password">
+        <button onclick="validateLogin()">Login</button>
+        <h1 id="loginResult">Result</h1>
+    </div>
+
+    <!--task8
+    Number Range Checker: Write a JavaScript program that accepts a number and uses nested
+if statements to first check whether the number is positive and then determine 
+whether it is below 50 or 50 and above.
+    -->
+     <div class="task8">
+        <h3>Number Range Checker</h3>
+        <input type="number" id="rangeInput" placeholder="Enter a number">
+        <button onclick="checkRange()">Check Range</button>
+        <h1 id="rangeResult">Result</h1>
+     </div>
+     
+
+     <!--task9
+     Electricity Bill Category: Write a JavaScript program that accepts the number 
+of electricity units consumed and uses an else if ladder to classify the consumption
+as Low, Medium, High, or Very High based on suitable unit ranges.-->
+
+<div class="task9">
+    <h3>Electricity Bill Category</h3>
+    <input type="number" id="unitsInput" placeholder="Enter units consumed">
+    <button onclick="classifyConsumption()">Classify</button>
+    <h1 id="consumptionResult">Result</h1>
+</div>
+
+<!-- task10
+ Student Admission Eligibility: Write a JavaScript program that accepts
+a student's mark and age and uses nested if statements to first check whether
+the mark is 50 or above and then check whether the age is 18 or above, displaying
+whether the student is Eligible or Not Eligible for Admission. -->
+
+<div class="task10">
+    <h3>Student Admission Eligibility</h3>
+    <input type="number" id="admissionMarksInput" placeholder="Enter marks">
+    <input type="number" id="admissionAgeInput" placeholder="Enter age">
+    <button onclick="checkAdmissionEligibility()">Check Eligibility</button>
+    <h1 id="admissionResult">Result</h1>
+    </div>
+    </div>
 </body>
 </html>
