@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>if else concept</title>
+    <link rel="stylesheet" href="./basic.css">
+    <script src="./basic.js"></script>
+</head>
+<body>
+    <div class="parent">
+        <legend>if else concepts</legend>
+        <!--task1
+          Find the number is positive or negative-->
+        <div class="task1">
+            <h3>Find the number is positive or negative</h3>
+            <input type="number" id="num1" placeholder="Enter a number"><br>
+            <button onclick="task1()">Click to view the result</button><br>
+            <div id="t1">Output will Display After clicking the button</div>
+        </div>
+        <!-- task2
+          Find the number is positive,negative or zero-->
+        <div class="task2">
+            <h3>Find the number is positive,negative or zero</h3>
+            <input type="number" id="num2" placeholder="Enter a number"><br>
+            <button onclick="task2()">Click to view the result</button><br>
+            <div id="t2">Output will Display After clicking the button</div>
+        </div>
+        <!-- task3
+         Eligibility to vote -->
+        <div class="task3">
+            <h3>Eligibility to vote</h3>
+            <input type="number" id="num3" placeholder="Enter age"><br>
+            <button onclick="task3()">Click to view the result</button><br>
+            <div id="t3">Output will Display After clicking the button</div>
+        </div>
+        <!-- task4
+         Eligibility to donate blood -->
+        <div class="task4">
+            <h3>Eligibility to donate blood</h3>
+            <input type="number" id="num4" placeholder="Enter age"><br>
+            <input type="number" id="num41" placeholder="Enter weight"><br>
+            <button onclick="task4()">Click to view the result</button>
+            <div id="t4">Output will Display After clicking the button</div>
+        </div>
+        <!-- task5
+         Odd number or Even  number -->
+        <div class="task5">
+            <h3>Odd number or Even  number</h3>
+            <input type="number" id="num5" placeholder="Enter a number"><br>
+            <button onclick="task5()">Click to view the result</button><br>
+            <div id="t5">Output will Display After clicking the button</div>
+        </div>
+        <!-- task6
+          Leap number -->
+        <div class="task6">
+            <h3>Leap number</h3>
+            <input type="number" id="num6" placeholder="Enter a year: "><br>
+            <button onclick="task6()">Click to view the result</button><br>
+            <div id="t6">Output will Display After clicking the button</div>
+        </div>
+        <!-- task7
+         get the total marks and fing the average -->
+        <div class="task7">
+            <h3>Get the total marks and fing the average</h3>
+            <input type="number" id="num7" placeholder="Enter total: "><br>
+            <input type="number" id="num71" placeholder="Enter No. of subjects: "><br>
+            <button onclick="task7()">Click to view the result</button><br>
+            <div id="t7">Output will Display After clicking the button</div>
+        </div>
+        <!-- task8
+         write a program to convert farenheit to centigrade and viceversa  (c=(5/9)f-32) -->
+        <div class="task8">
+            <h3>farenheit to centigrade and viseversa</h3>
+            <input type="number" id="num8" placeholder="Enter farenheit value"><br>
+            <input type="number" id="num81" placeholder="Enter celcius value"><br>
+            <button onclick="task8()">Click to view the result</button><br>
+            <div id="t8">Output will Display After clicking the button</div>
+            <div id="t81">Output will Display After clicking the button</div>
+
+        </div>
+        <!-- task9
+         swap two nos without using third variable -->
+        <div class="task9">
+            <h3>Swap two nos without using third variable</h3>
+            <input type="number" id="num9" placeholder="Enter A"><br>
+            <input type="number" id="num91" placeholder="Enter B"><br>
+            <button onclick="task9()">Click to view the result</button><br>
+            <div id="t9">Output will Display After clicking the button</div>
+            <div id="t09">Output will Display After clicking the button</div>
+        </div>
+        <!-- task10
+         find out whether the number is single digit or not -->
+        <div class="task10">
+            <h3> Find out whether the number is single digit or not </h3>
+            <input type="number" id="num10" placeholder="Enter a number"><br>
+            <button onclick="task10()">Click to check the number</button><br>
+            <div id="t10">Output will Display After clicking the button</div>
+        </div>
+        <!-- task11
+         find the largest of three numbers -->
+        <div class="task11">
+            <h3>Find the largest of three numbers</h3>
+            <input type="number" id="num11" placeholder="Enter a number"><br>
+            <input type="number" id="num112" placeholder="Enter a number"><br>
+            <input type="number" id="num113" placeholder="Enter a number"><br>
+            <button onclick="task11()">Click to view the result</button><br>
+            <div id="t11">Output will Display After clicking the button</div>
+        </div>
+        <!-- task12
+         using if ,elif,else statement , frame a calculator program -->
+        <div class="task12">
+            <h3>Calculator program</h3>
+            <input type="number" id="num12" placeholder="Enter a number"><br>
+            <input type="number" id="num121" placeholder="Enter a number"><br>
+            <input type="text" id="num122" placeholder="Enter a symbol"><br>
+            <button onclick="task12()">Click to view the result</button><br>
+            <div id="t12">Output will Display After clicking the button</div>
+        </div>
+        <!-- task13
+         check whether the number is single digit or not..if the given number is single digit then display them in words. -->
+        <div class="task13">
+            <h3>single digit or not and display them in words</h3>
+            <input type="number" id="num13" placeholder="Enter number"><br>
+            <button onclick="task13()">Click to view the result</button><br>
+            <div id="t13">Output will Display After clicking the button</div>
+            <div id="t131">Number in words</div>
+        </div>
+        <!-- task14
+         get the subject marks for a single student program to get total and average and percentage if %>=80   grade 1 % 60 to 80 grade 2 % <60   grade 3 -->
+        <div class="task14">
+            <h3>To get total and average and percentage</h3>
+            <input type="number" id="sub1" placeholder="Enter your language marks"><br>
+            <input type="number" id="sub2" placeholder="Enter you English exam marks"><br>
+            <input type="number" id="sub3" placeholder="Enter your Maths exam marks"><br>
+            <input type="number" id="sub4" placeholder="Enter your Science exam marks"><br>
+            <input type="number" id="sub5" placeholder="Enter your Social Science exam marks"><br>
+            <button onclick="task14()">Click to view the result</button><br>
+            <div id="t14">Total obtained</div>
+            <div id="t141">Average obtained</div>             <div id="t142">percentage obtained</div>         <div id="t143">Grade obtained</div>
+        </div>
+        <!-- task15
+         )calculate the energy bill units consumed          rate 200-300                    100-200                   <100                         3.50 2.50 1.50 -->
+        <div class="task15">
+            <h3>Energy bill</h3>
+           <input type="number" id="num15" placeholder="Enter 2digit number"><br>
+            <button onclick="task15()">Click to view the result</button><br>
+            <div id="t15">Output will Display After clicking the button</div>
+        </div>
+        <!-- task16
+            get a two digit number: print the digits of number seperately-->
+        <div class="task16">
+            <h3>Two digit number: print the digits of number seperately</h3>
+            <input type="number" id="num16" placeholder="Enter the units consumed"><br>
+            <button onclick="task16()">Click to view the result</button><br>
+            <div id="t16">Output will Display After clicking the button</div>
+        </div>
+        <!-- task17
+          Get theory score and practical score and check whether it is validProvided: theory total=50 practical total=50 total score=100 -->
+        <div class="task17">
+            <h3> Get theory score and practical score and check whether it is valid</h3>
+            <input type="number" id="num17" placeholder="Enter practical marks"><br>
+            <input type="number" id="num171" placeholder="Enter theory mearks"><br>
+            <button onclick="task17()">Click to view the result</button><br>
+            <div id="t17">Output will Display After clicking the button</div>
+        </div>
+        <!-- task18
+         Get name list get the subjects name for language subjects ,maths and social only theory marks for science include both theory and practical find the total and perentage of their score rank them based on their marks. -->
+         <div class="task18">
+            <h3>Find the total and perentage of their score rank them based on their marks</h3>
+            <input type="number" id="sbj1" placeholder="Language marks"><br>
+            <input type="number" id="sbj2" placeholder="English marks"><br>
+            <input type="number" id="sbj3" placeholder="Maths marks"><br>
+            <input type="number" id="sbj4" placeholder="practical marks"><br>
+            <input type="number" id="sbj5" placeholder="theory marks"><br>
+            <input type="number" id="sbj6" placeholder="Social Science marks"><br>
+            <button onclick="task18()">Click to view the result</button><br>
+            <div id="t18">Science marks</div>
+            <div id="t181">Total obtained</div>
+            <div id="t182">Average obtained</div>             <div id="t183">percentage obtained</div>         <div id="t184">Grade obtained</div>
+        </div>
+         </div>
+    </div>
+</body>
+</html>

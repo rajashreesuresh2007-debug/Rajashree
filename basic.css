@@ -1,0 +1,157 @@
+.parent{
+    border: 2px solid;
+    padding: 10px;
+    display:flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-around;
+}
+legend{
+    border: 2px solid red;
+    font-style: bold;
+    font-size: larger;
+    font-weight: 100px;
+    height: 25px;
+    border-radius: 3px;
+    text-decoration: underline solid;
+    width: 100%;
+    text-align: center;
+}
+h3{
+    text-decoration: underline black;
+}
+.task1{
+    border: 2px solid yellow;
+    padding: 10px;
+    margin: 20px;
+    height: 400px;
+    width: 400px;
+}
+.task2{
+    border: 2px solid yellowgreen;
+    padding: 10px;
+    margin: 20px;
+     height: 400px;
+     width: 400px;
+}
+.task3{
+    border: 2px solid palegoldenrod;
+    padding: 10px;
+    margin: 20px;
+     height: 400px;
+     width: 400px;
+     
+}
+.task4{
+    border: 2px solid peachpuff;
+    padding: 10px;
+    margin: 20px;
+    width: 400px;
+     height: 400px;
+}
+.task5{
+    border: 2px solid rgb(152, 152, 69);
+    padding: 10px;
+    margin: 20px;
+     height: 400px;
+     width: 400px;
+}.task6{
+    border: 2px solid rgb(176, 113, 4);
+    padding: 10px;
+    margin: 20px;
+     height: 400px;
+     width: 400px;
+}
+.task7{
+    border: 2px solid rosybrown;
+    padding: 10px;
+    margin: 20px;
+     height: 400px;
+     width: 400px;
+}
+.task8{
+    border: 2px solid pink;
+    padding: 10px;
+    margin: 20px;
+     height: 400px;
+     width: 400px;
+}
+.task9{
+    border: 2px solid palevioletred;
+    padding: 10px;
+    margin: 20px;
+     height: 400px;
+     width: 400px;
+}
+.task10{
+    border: 2px solid brown;
+    padding: 10px;
+    margin: 20px;
+     height: 400px;
+     width: 400px;
+}
+.task11{
+    border: 2px solid palegreen;
+    padding: 10px;
+    margin: 20px;
+     height: 400px;
+     width: 400px;
+}
+.task12{
+    border: 2px solid green;
+    padding: 10px;
+    margin: 20px;
+     height: 400px;
+     width: 400px;
+}
+.task13{
+    border: 2px solid gray;
+    padding: 10px;
+    margin: 20px;
+     height: 400px;
+     width: 400px;
+}
+.task14{
+    border: 2px solid rebeccapurple;
+    padding: 10px;
+    margin: 20px;
+     height: 400px;
+     width: 400px;
+}
+.task15{
+    border: 2px solid purple;
+    padding: 10px;
+    margin: 20px;
+     height: 400px;
+     width: 400px;
+}
+.task16{
+    border: 2px solid violet;
+    padding: 10px;
+    margin: 20px;
+     height: 400px;
+     width: 400px;
+}
+.task17{
+    border: 2px solid blue;
+    padding: 10px;
+    margin: 20px;
+     height: 400px;
+     width: 400px;
+}
+.task18{
+    border: 2px solid seagreen;
+    padding: 10px;
+    margin: 20px;
+     height: 400px;
+     width: 400px;
+}
+
+
+
+
+
+
+
+
+
