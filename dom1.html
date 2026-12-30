@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM concept example</title>
+    <script src="./dom1.js"></script>
+    <link rel="stylesheet" href="./dom1.css">
+</head>
+<body>
+    <legend>DOM Selection Basics</legend>
+    <div class="parent">
+        <div class="task1">
+            <!-- task1 
+             Change the text content of a paragraph. -->
+             <p id="para"> 
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum accusamus esse tenetur architecto odio obcaecati modi ab ea quasi, tempore rerum explicabo, velit optio adipisci error tempora voluptatem necessitatibus.
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Asperiores ipsum nam saepe veniam suscipit animi at illo. Dolor quis repellat, atque a reiciendis, illum nam eveniet, quo fugiat sit voluptatibus!
+             </p>
+             <button onclick="t1()">Click to change the content</button>
+        </div>
+        <div class="task2">
+            <!-- task 2
+             Change the heading color using a button.-->
+             <h1 id="head">Welcome</h1>
+             <button onclick="t2()">Click to change the heading color</button>
+        </div> 
+        <div class="task3">
+            <!-- task3
+             Change the background color of a webpage. -->
+             <button onclick="t3()">Click to change the background color</button>
+
+        </div>
+        <div class="task4">
+            <!-- task4
+             Change the font size of a paragraph. -->
+            <p id="head4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum accusamus esse tenetur architecto odio obcaecati modi ab ea quasi, tempore rerum explicabo, velit optio adipisci error tempora voluptatem necessitatibus.
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Asperiores ipsum nam saepe veniam suscipit animi at illo. Dolor quis repellat, atque a reiciendis, illum nam eveniet, quo fugiat sit voluptatibus!</p>
+             <button onclick="t4()">Click to change the font size</button>
+        </div>
+        <div class="task5">
+            <!-- task5
+             Change the image source using a button. -->
+             <img src="download.jpg" alt="" id="img4">
+             <button onclick="t5()">Click to change the image source</button>
+        </div>
+        <div class="task6">
+            <!-- task6
+              Hide and show an HTML element. -->
+              <div class="task6">
+    <h1 id="head6">Welcome</h1>
+    <button onclick="hide()">Hide</button>
+    <button onclick="show()">Show</button>
+</div>
+        </div>
+        <div class="task7">
+            <!-- task7
+              Change the text of multiple paragraphs using class selection. -->
+        <div class="para7">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum accusamus esse tenetur architecto odio obcaecati modi ab ea quasi, tempore rerum explicabo, velit optio adipisci error tempora voluptatem necessitatibus.
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit.</div>
+            
+        
+        <div class="para7">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum accusamus esse tenetur architecto odio obcaecati modi ab ea quasi, tempore rerum explicabo, velit optio adipisci error tempora voluptatem necessitatibus.
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit.</div>
+            
+        
+        <div class="para7">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum accusamus esse tenetur architecto odio obcaecati modi ab ea quasi, tempore rerum explicabo, velit optio adipisci error tempora voluptatem necessitatibus.
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit.</div>
+            
+        </div>
+         <button onclick="t7()">Click to change the text </button>
+        <div class="task8">
+            <!-- task8
+              Change the background color of all list items. -->
+              <ul>
+                <li id="l1">Fight</li>
+                <li id="l2">Violence</li>
+                <li id="l3">Stunt</li> 
+              </ul>
+            <button onclick="t8()"> Change the background color of list items</button>
+        </div>
+        <div class="task9">
+            <!-- task9
+              Display the number of paragraphs on a webpage.-->
+    <p>First paragraph</p>
+    <p>Second paragraph</p>
+    <p>Third paragraph</p>
+
+    <button onclick="t9()">Count Paragraphs</button>
+
+    <h3 id="result7"></h3>
+</div>
+            
+        <div class="task10">
+            <!-- task10
+              Change an HTML link's URL dynamically.-->
+              <a  id="link1" href="https://www.myntra.com/" >Click</a>
+              <button onclick="t10()">Click to change the URL dynamically</button>
+        </div>
+    </div>
+</body>
+</html>
